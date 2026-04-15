@@ -1,0 +1,9 @@
+**/*
+!.gitignore
+!float_gold.py
+!float_window.py
+!goldapi.py
+!settings_store.py
+!icon.ico
+!README.md
+!LICENSE
